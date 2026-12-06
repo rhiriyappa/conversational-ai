@@ -1,6 +1,6 @@
 
 <h1 id="pharmacy-conversational-ai-reference-architecture-implementation-plan">Pharmacy Conversational AI — Reference Architecture &amp; Implementation Plan</h1>
-<p>Oct 7, 2026 · @Ram</p>
+<p>Oct 7, 2026 
 <h2 id="executive-summary">Executive summary</h2>
 <p>Build one governed conversational AI platform that serves three audiences — patients, payers, and pharmacy support teams — through a shared agent runtime, a patient episodic memory service, and FHIR/NCPDP-native integrations, delivered in four phases over roughly 12 months.</p>
 <p>The core design choice is <strong>one platform, three persona-scoped experiences</strong>. Each persona gets its own channels, tools, and authorization scope, but all share the same orchestration, retrieval, memory, guardrails, and observability. This avoids three divergent bots with three compliance reviews.</p>
